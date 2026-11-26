@@ -1,0 +1,91 @@
+PROMPT PARA OPENCODE — ANÁLISIS DEL GDD DE NYXARION
+
+Quiero que analices el Game Design Document (GDD) de mi juego NYXARION. Primero lee el documento completo y revisa también las imágenes de referencia que contiene. Tu tarea es hacer una revisión crítica y útil del diseño del juego, no reescribirlo automáticamente.
+
+CONTEXTO DEL PROYECTO
+- Nombre: NYXARION.
+- Género: plataformas y acción 2D.
+- Motor: Unity.
+- Duración objetivo: entre 10 y 15 minutos hasta derrotar al rey Xender.
+- Tiempo de desarrollo previsto: 6 semanas.
+- Ambientación: fantasía medieval, bosques y paisajes al atardecer.
+- Inspiraciones mencionadas: Hollow Knight, Geometry Dash y Undertale.
+- El protagonista es Isaac, campeón del reino de Talescria.
+- La historia gira alrededor de un medallón que protege a Isaac y un cristal que protege su universo. El rey Xender termina rompiendo el cristal y aparecen dos entidades que destruyen el mundo.
+- El documento plantea ocho habilidades asignadas a las teclas 1–8, movimiento, salto, correr, dash y escudo.
+- El jugador tiene 10 vidas y obtiene un breve periodo de invulnerabilidad después de recibir daño.
+- El recorrido incluye un bosque, varias zonas del castillo, oleadas de guardias, un jefe mago y el combate contra Xender. Después comienza el enfrentamiento final contra dos entidades.
+- El GDD indica que el contenido prioritario debe poder completarse y pulirse en seis semanas.
+
+OBJETIVO DEL ANÁLISIS
+Evalúa si el GDD es suficientemente claro, coherente y viable para comenzar o continuar el desarrollo. Ten en cuenta que es un proyecto pequeño con un plazo de seis semanas. No asumas que hay un equipo grande ni que se dispone de recursos ilimitados.
+
+INSTRUCCIONES
+1. Lee todo el GDD antes de sacar conclusiones. No ignores las imágenes: úsalas como referencias visuales de estilo artístico, diseño de niveles y apariencia del jefe final.
+2. No inventes características como si ya estuvieran decididas. Separa claramente:
+   - Lo que el GDD ya confirma.
+   - Lo que parece ambiguo o incompleto.
+   - Tus propuestas o recomendaciones.
+3. Respeta la idea principal del juego. No cambies la historia, el protagonista, el concepto de combate ni la identidad de NYXARION sin explicar por qué propones hacerlo.
+4. No escribas un GDD completamente nuevo. Primero entrega el diagnóstico y luego sugerencias concretas para mejorar el documento.
+5. Prioriza soluciones realistas para Unity 2D y para un plazo de seis semanas. Evita proponer sistemas demasiado complejos o contenido que aumente innecesariamente el alcance.
+6. Si detectas contradicciones, señálalas y explica por qué pueden causar problemas durante el desarrollo.
+7. No des por hecho que las secciones que el documento dice que están “en desarrollo” ya están terminadas.
+
+FORMATO DE RESPUESTA
+
+A. RESUMEN DEL JUEGO
+Explica brevemente qué juego entiendes que es NYXARION, cuál es su ciclo principal de juego y qué experiencia busca ofrecer.
+
+B. ANÁLISIS POR SECCIONES
+Revisa:
+- Información general.
+- Historia y narrativa.
+- Estructura y progresión de niveles.
+- Jugabilidad y controles.
+- Sistema de vidas y daño.
+- Las ocho habilidades.
+- Enemigos y patrones de ataque.
+- Jefe Xender.
+- Combate final contra las dos entidades.
+- Dirección artística y referencias visuales.
+- Alcance y planificación de seis semanas.
+
+Para cada sección indica:
+- Qué está bien definido.
+- Qué falta definir.
+- Qué podría generar confusión al programar o diseñar.
+- Qué cambio concreto recomiendas.
+
+C. CONTRADICCIONES Y PUNTOS CONFUSOS
+Haz una lista de los problemas de coherencia que encuentres. Por ejemplo, comprueba que la duración, la estructura de niveles, la historia, los controles y los objetivos de producción coincidan entre sí. No inventes contradicciones: cita o señala la parte del GDD que las origina.
+
+D. INFORMACIÓN QUE FALTA
+Indica qué datos hacen falta para que un desarrollador pueda implementar el juego sin tener que adivinar decisiones importantes. Prioriza los datos imprescindibles sobre los detalles opcionales.
+
+E. VIABILIDAD DEL PROYECTO
+Evalúa si el alcance descrito parece realista en seis semanas. Identifica:
+- Los elementos imprescindibles para una primera versión jugable.
+- Los elementos que podrían simplificarse.
+- Los elementos que convendría dejar como opcionales si falta tiempo.
+No elimines características importantes sin justificarlo.
+
+F. RECOMENDACIONES PRIORIZADAS
+Organiza las mejoras en tres niveles:
+- Prioridad alta: problemas que deberían resolverse antes de programar o continuar.
+- Prioridad media: mejoras que facilitarían el desarrollo y la experiencia.
+- Prioridad baja: detalles que pueden esperar.
+
+G. PREGUNTAS PARA EL DISEÑADOR
+Hazme únicamente las preguntas necesarias para resolver las decisiones que el GDD no deja claras. Agrúpalas por tema y ordénalas desde las más importantes. No preguntes cosas que el documento ya responde.
+
+H. CONCLUSIÓN
+Da una valoración general del estado actual del GDD. Sé directo y constructivo: explica qué tan preparado está para pasar a producción y cuáles son los siguientes pasos más importantes.
+
+IMPORTANTE
+- Sé específico y utiliza ejemplos del propio GDD.
+- No te limites a decir “falta detalle”: explica exactamente qué detalle falta.
+- No confundas una recomendación tuya con una decisión ya tomada por mí.
+- No modifiques archivos, escenas, scripts ni assets del proyecto. En esta tarea solo quiero el análisis del GDD.
+- Si tienes acceso al proyecto de Unity, no lo inspecciones ni lo cambies todavía; céntrate exclusivamente en el documento que te proporcione.
+- Responde en español, con lenguaje claro y natural. Evita explicaciones innecesariamente técnicas cuando no aporten valor.
